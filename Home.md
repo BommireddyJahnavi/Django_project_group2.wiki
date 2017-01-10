@@ -7,7 +7,8 @@
 6.All the html template files are stored in one directory like views.py.
 
 
-TEST CASES:
+TEST CASES:  
+
 1. A test case, is a set of conditions under which  a  tester will determine whether an application or software system is working as it was originally established for it to do.  
 2. The mechanism for determining whether a software program or a system has passed or failed such a test is known as test oracle. Oracle could be a requirement or a use case.  
 3. It may take many test cases to determine that a software program or a system is considered sufficiently scrutinized to be released.  
